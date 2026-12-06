@@ -1,24 +1,44 @@
 #!/usr/bin/env python3
 """
-scrape_forex_factory.py
+fetch_calendar.py
 
-Scrapes the Forex Factory economic calendar (https://www.forexfactory.com/calendar)
+Fetches the Forex Factory economic calendar from Forex Factory's own free
+weekly XML feed (https://nfs.faireconomy.media/ff_calendar_thisweek.xml)
 and writes the current week's events to a JSON file.
 
+Why XML instead of scraping the HTML calendar page:
+    Forex Factory blocks requests from GitHub Actions runners with
+    403 Forbidden on https://www.forexfactory.com/calendar, so the old
+    cloudscraper-based HTML scrape failed 6 times in a row (2026-12-03
+    to 2026-12-06). The XML feed is published by Forex Factory itself,
+    needs no key, and is the same data the EAs consume.
+
+Output format is kept identical to the old HTML scraper so existing
+consumers of calendar_data.json keep working:
+    {
+      "updated_at": "2026-12-06 21:55:00 JST",
+      "source_timezone_note": "...",
+      "events": [
+        {"date": "Mon Dec 7", "time": "12:35am", "currency": "AUD",
+         "event": "ANZ Job Advertisements m/m", "impact": "Low"},
+        ...
+      ]
+    }
+
 Notes on timezone:
-    Forex Factory's calendar displays times in the site's configured timezone
-    (by default: America/New York). This script does NOT convert those times;
-    it stores them exactly as shown on the page. Only "updated_at" is recorded
-    in JST, as a run-timestamp for your own reference.
+    Times in the XML feed are US Eastern Time (America/New_York), the
+    same as the calendar page's site default. This script stores them
+    exactly as published; it does NOT convert them. Only "updated_at"
+    is recorded in JST, as a run-timestamp for your own reference.
 
 Usage:
-    python scrape_forex_factory.py [-o OUTPUT_PATH] [--retries N] [--timeout SECONDS]
+    python fetch_calendar.py [-o OUTPUT_PATH] [--retries N] [--timeout SECONDS]
 
 Environment variables:
     FF_OUTPUT_PATH   Overrides the default output path (calendar_data.json)
 
 Requirements:
-    pip install -r requirements.txt
+    Python 3.8+ standard library only (no third-party packages).
 """
 
 import argparse
@@ -27,12 +47,11 @@ import logging
 import os
 import sys
 import time
+import urllib.request
+import urllib.error
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from typing import Optional
-
-import cloudscraper
-from bs4 import BeautifulSoup
-from bs4.element import Tag
 
 logging.basicConfig(
     level=logging.INFO,
@@ -40,29 +59,32 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-URL = "https://www.forexfactory.com/calendar"
+URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.xml"
 JST = timezone(timedelta(hours=9))
 
-# Cycle through a couple of browser fingerprints in case one gets flagged.
-BROWSER_PROFILES = [
-    {"browser": "chrome", "platform": "windows", "desktop": True},
-    {"browser": "chrome", "platform": "darwin", "desktop": True},
-    {"browser": "firefox", "platform": "windows", "desktop": True},
-]
+# Impact values in the XML feed: High / Medium / Low / Holiday.
+# Map Holiday to the old scraper's vocabulary ("Non-Economic").
+IMPACT_MAP = {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "holiday": "Non-Economic",
+}
 
 
-def fetch_page(timeout: int = 15, retries: int = 3, backoff: float = 2.0) -> Optional[str]:
-    """Fetch the calendar page HTML, retrying with backoff on failure."""
+def fetch_xml(timeout: int = 15, retries: int = 3, backoff: float = 2.0) -> Optional[bytes]:
+    """Fetch the XML feed, retrying with backoff on failure."""
     last_error: Optional[Exception] = None
 
     for attempt in range(1, retries + 1):
-        profile = BROWSER_PROFILES[(attempt - 1) % len(BROWSER_PROFILES)]
-        scraper = cloudscraper.create_scraper(browser=profile)
         try:
-            logger.info("Fetching %s (attempt %d/%d, profile=%s)", URL, attempt, retries, profile)
-            response = scraper.get(URL, timeout=timeout)
-            response.raise_for_status()
-            return response.text
+            logger.info("Fetching %s (attempt %d/%d)", URL, attempt, retries)
+            request = urllib.request.Request(
+                URL,
+                headers={"User-Agent": "Mozilla/5.0 (compatible; forex-news calendar fetcher)"},
+            )
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read()
         except Exception as exc:  # noqa: BLE001 - want to retry on anything network-related
             last_error = exc
             logger.warning("Attempt %d failed: %s", attempt, exc)
@@ -75,96 +97,57 @@ def fetch_page(timeout: int = 15, retries: int = 3, backoff: float = 2.0) -> Opt
     return None
 
 
-def classify_impact(impact_cell: Optional[Tag]) -> str:
-    """
-    Determine impact level from a calendar__impact cell.
-
-    Prefers the `title` attribute of the inner icon span (e.g. "High Impact
-    Expected", "Non-Economic"), which is far more reliable than matching CSS
-    color classes. Falls back to class-name matching if no title is present.
-    """
-    if impact_cell is None:
-        return "Unknown"
-
-    icon = impact_cell.find("span")
-    if icon is None:
-        return "Unknown"
-
-    title = (icon.get("title") or "").strip().lower()
-    if title:
-        if "high" in title:
-            return "High"
-        if "medium" in title:
-            return "Medium"
-        if "low" in title:
-            return "Low"
-        if "non-economic" in title or "non economic" in title:
-            return "Non-Economic"
-
-    # Fallback: infer from CSS classes on the icon.
-    classes = " ".join(icon.get("class", [])).lower()
-    if "red" in classes:
-        return "High"
-    if "ora" in classes or "orange" in classes:
-        return "Medium"
-    if "yel" in classes or "yellow" in classes:
-        return "Low"
-    if "gra" in classes or "gray" in classes or "grey" in classes:
-        return "Non-Economic"
-
-    return "Unknown"
+def format_date(date_str: str) -> str:
+    """Convert XML date "12-07-2026" (MM-DD-YYYY) to old format "Mon Dec 7"."""
+    try:
+        dt = datetime.strptime(date_str.strip(), "%m-%d-%Y")
+        return dt.strftime("%a %b ") + str(dt.day)
+    except (ValueError, AttributeError):
+        return date_str.strip()
 
 
-def scrape_forex_factory_calendar(timeout: int = 15, retries: int = 3) -> Optional[dict]:
-    """Scrape the calendar page and return a dict with events, or None on failure."""
-    html = fetch_page(timeout=timeout, retries=retries)
-    if html is None:
+def parse_calendar(xml_bytes: bytes) -> Optional[dict]:
+    """Parse the XML feed and return a dict with events, or None on failure."""
+    try:
+        text = xml_bytes.decode("windows-1252")
+    except (UnicodeDecodeError, LookupError):
+        text = xml_bytes.decode("utf-8", errors="replace")
+
+    try:
+        root = ET.fromstring(text)
+    except ET.ParseError as exc:
+        logger.error("Failed to parse XML: %s", exc)
         return None
 
-    soup = BeautifulSoup(html, "html.parser")
     now_jst = datetime.now(JST)
 
     result: dict = {
         "updated_at": now_jst.strftime("%Y-%m-%d %H:%M:%S JST"),
         "source_timezone_note": (
-            "date/time fields are exactly as displayed on forexfactory.com "
-            "at scrape time (site default: America/New York)"
+            "date/time fields are exactly as published in the Forex Factory "
+            "weekly XML feed (US Eastern Time, America/New_York)"
         ),
         "events": [],
     }
 
-    rows = soup.find_all("tr", class_="calendar__row")
+    for event_el in root.findall("event"):
+        title = (event_el.findtext("title") or "").strip()
+        currency = (event_el.findtext("country") or "").strip()
+        date_raw = (event_el.findtext("date") or "").strip()
+        time_raw = (event_el.findtext("time") or "").strip()
+        impact_raw = (event_el.findtext("impact") or "").strip()
 
-    current_date = ""
-    current_time = ""
-
-    for row in rows:
-        date_cell = row.find("td", class_="calendar__date")
-        if date_cell and date_cell.text.strip():
-            current_date = date_cell.text.strip()
-
-        time_cell = row.find("td", class_="calendar__time")
-        if time_cell and time_cell.text.strip():
-            current_time = time_cell.text.strip()
-
-        currency_cell = row.find("td", class_="calendar__currency")
-        currency = currency_cell.text.strip() if currency_cell else ""
-
-        event_cell = row.find("td", class_="calendar__event")
-        event_title = event_cell.text.strip() if event_cell else ""
-
-        impact_cell = row.find("td", class_="calendar__impact")
-        impact_level = classify_impact(impact_cell)
+        impact = IMPACT_MAP.get(impact_raw.lower(), "Unknown")
 
         # Keep only rows that have both a currency and an event title.
-        if currency and event_title:
+        if currency and title:
             result["events"].append(
                 {
-                    "date": current_date,
-                    "time": current_time,
+                    "date": format_date(date_raw),
+                    "time": time_raw,
                     "currency": currency,
-                    "event": event_title,
-                    "impact": impact_level,
+                    "event": title,
+                    "impact": impact,
                 }
             )
 
@@ -172,7 +155,7 @@ def scrape_forex_factory_calendar(timeout: int = 15, retries: int = 3) -> Option
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Scrape the Forex Factory economic calendar.")
+    parser = argparse.ArgumentParser(description="Fetch the Forex Factory economic calendar (XML feed).")
     parser.add_argument(
         "-o",
         "--output",
@@ -187,7 +170,12 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
 
-    data = scrape_forex_factory_calendar(timeout=args.timeout, retries=args.retries)
+    xml_bytes = fetch_xml(timeout=args.timeout, retries=args.retries)
+    if xml_bytes is None:
+        logger.error("Failed to retrieve data. No output file written.")
+        return 1
+
+    data = parse_calendar(xml_bytes)
 
     if not data or not data["events"]:
         logger.error("Failed to retrieve data. No output file written.")
