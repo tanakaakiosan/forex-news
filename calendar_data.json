@@ -1,17 +1,17 @@
 {
-    "updated_at": "2026-12-07 04:56:10 JST",
+    "updated_at": "2026-12-07 15:35:59 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
             "date": "Mon Dec 7",
-            "time": "12:35am",
+            "time": "12:29am",
             "currency": "AUD",
             "event": "ANZ Job Advertisements m/m",
             "impact": "Low"
         },
         {
             "date": "Mon Dec 7",
-            "time": "12:40am",
+            "time": "12:30am",
             "currency": "AUD",
             "event": "ANZ Job Advertisements m/m",
             "impact": "Low"
