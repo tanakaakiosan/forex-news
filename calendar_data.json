@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-08 10:24:48 JST",
+    "updated_at": "2026-12-09 02:45:22 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -172,14 +172,14 @@
         },
         {
             "date": "Tue Dec 8",
-            "time": "3:03am",
+            "time": "2:30am",
             "currency": "CNY",
             "event": "Trade Balance",
             "impact": "Low"
         },
         {
             "date": "Tue Dec 8",
-            "time": "3:04am",
+            "time": "2:30am",
             "currency": "CNY",
             "event": "USD-Denominated Trade Balance",
             "impact": "Low"
@@ -242,7 +242,7 @@
         },
         {
             "date": "Tue Dec 8",
-            "time": "10:33am",
+            "time": "10:02am",
             "currency": "GBP",
             "event": "10-y Bond Auction",
             "impact": "Low"
@@ -256,14 +256,14 @@
         },
         {
             "date": "Tue Dec 8",
-            "time": "1:15pm",
+            "time": "1:14pm",
             "currency": "USD",
             "event": "ADP Weekly Employment Change",
             "impact": "Low"
         },
         {
             "date": "Tue Dec 8",
-            "time": "1:16pm",
+            "time": "1:15pm",
             "currency": "USD",
             "event": "ADP Weekly Employment Change",
             "impact": "Low"
@@ -295,6 +295,13 @@
             "currency": "USD",
             "event": "Trade Balance",
             "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 8",
+            "time": "2:30pm",
+            "currency": "USD",
+            "event": "Treasury Sec Bessent Speaks",
+            "impact": "Medium"
         },
         {
             "date": "Tue Dec 8",
