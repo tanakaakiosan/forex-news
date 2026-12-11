@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-10 22:18:36 JST",
+    "updated_at": "2026-12-11 17:56:50 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -585,7 +585,7 @@
         },
         {
             "date": "Thu Dec 10",
-            "time": "7:00pm",
+            "time": "6:58pm",
             "currency": "USD",
             "event": "Federal Budget Balance",
             "impact": "Low"
@@ -593,15 +593,15 @@
         {
             "date": "Thu Dec 10",
             "time": "9:30pm",
-            "currency": "NZD",
-            "event": "BusinessNZ Manufacturing Index",
+            "currency": "AUD",
+            "event": "Mid-Year Economic and Fiscal Outlook",
             "impact": "Low"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "12:03am",
-            "currency": "AUD",
-            "event": "Mid-Year Economic and Fiscal Outlook",
+            "date": "Thu Dec 10",
+            "time": "9:30pm",
+            "currency": "NZD",
+            "event": "BusinessNZ Manufacturing Index",
             "impact": "Low"
         },
         {
