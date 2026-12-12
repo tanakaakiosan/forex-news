@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-11 17:56:50 JST",
+    "updated_at": "2026-12-12 14:15:48 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -658,20 +658,6 @@
             "time": "9:00am",
             "currency": "EUR",
             "event": "Italian Industrial Production m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "9:03am",
-            "currency": "CNY",
-            "event": "M2 Money Supply y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "9:03am",
-            "currency": "CNY",
-            "event": "New Loans",
             "impact": "Low"
         },
         {
