@@ -1,726 +1,929 @@
 {
-    "updated_at": "2026-12-13 06:40:56 JST",
+    "updated_at": "2026-12-13 20:57:08 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
-            "date": "Mon Dec 7",
-            "time": "12:29am",
-            "currency": "AUD",
-            "event": "ANZ Job Advertisements m/m",
+            "date": "Sun Dec 13",
+            "time": "9:30pm",
+            "currency": "NZD",
+            "event": "BusinessNZ Services Index",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "12:30am",
-            "currency": "AUD",
-            "event": "ANZ Job Advertisements m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "5:00am",
+            "date": "Sun Dec 13",
+            "time": "11:50pm",
             "currency": "JPY",
-            "event": "Leading Indicators",
+            "event": "Tankan Manufacturing Index",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "7:00am",
-            "currency": "EUR",
-            "event": "German Factory Orders m/m",
+            "date": "Sun Dec 13",
+            "time": "11:50pm",
+            "currency": "JPY",
+            "event": "Tankan Non-Manufacturing Index",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "7:04am",
+            "date": "Mon Dec 14",
+            "time": "12:01am",
             "currency": "GBP",
-            "event": "Lloyds HPI m/m",
+            "event": "Rightmove HPI m/m",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "8:00am",
-            "currency": "CHF",
-            "event": "Foreign Currency Reserves",
+            "date": "Mon Dec 14",
+            "time": "4:30am",
+            "currency": "JPY",
+            "event": "Revised Industrial Production m/m",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
+            "date": "Mon Dec 14",
             "time": "8:00am",
             "currency": "CHF",
+            "event": "SECO Consumer Climate",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "9:03am",
+            "currency": "CNY",
+            "event": "M2 Money Supply y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "9:03am",
+            "currency": "CNY",
+            "event": "New Loans",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "CPI m/m",
+            "impact": "High"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Median CPI y/y",
+            "impact": "High"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Trimmed CPI y/y",
+            "impact": "High"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Common CPI y/y",
+            "impact": "Medium"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Core CPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Manufacturing Sales m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "FOMC Member Musalem Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "2:30pm",
+            "currency": "GBP",
+            "event": "CB Leading Index m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "4:15pm",
+            "currency": "All",
+            "event": "G20 Meetings",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "10:30pm",
+            "currency": "AUD",
+            "event": "RBA Assist Gov Kent Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 14",
+            "time": "11:30pm",
+            "currency": "AUD",
+            "event": "Westpac Consumer Sentiment",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "1:30am",
+            "currency": "CNY",
+            "event": "New Home Prices m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "2:00am",
+            "currency": "CNY",
+            "event": "Fixed Asset Investment ytd/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "2:00am",
+            "currency": "CNY",
+            "event": "Industrial Production y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "2:00am",
+            "currency": "CNY",
+            "event": "NBS Press Conference",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "2:00am",
+            "currency": "CNY",
+            "event": "Retail Sales y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "2:00am",
+            "currency": "CNY",
             "event": "Unemployment Rate",
             "impact": "Low"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "9:15am",
+            "date": "Tue Dec 15",
+            "time": "7:00am",
+            "currency": "EUR",
+            "event": "German WPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "7:00am",
             "currency": "GBP",
-            "event": "BOE Gov Bailey Speaks",
+            "event": "Unemployment Rate",
+            "impact": "High"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "Average Earnings Index 3m/y",
             "impact": "Medium"
         },
         {
-            "date": "Mon Dec 7",
-            "time": "9:30am",
-            "currency": "EUR",
-            "event": "Sentix Investor Confidence",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "10:00am",
-            "currency": "EUR",
-            "event": "Final Employment Change q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "10:00am",
-            "currency": "EUR",
-            "event": "Revised GDP q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "10:30am",
-            "currency": "GBP",
-            "event": "MPC Member Breeden Speaks",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:30am",
-            "currency": "GBP",
-            "event": "MPC Member Ramsden Speaks",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "1:30pm",
-            "currency": "EUR",
-            "event": "ECB President-Designate Hernandez de Cos Speaks",
-            "impact": "High"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "8:00pm",
-            "currency": "USD",
-            "event": "Consumer Credit m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "9:45pm",
-            "currency": "NZD",
-            "event": "Manufacturing Sales q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:30pm",
-            "currency": "JPY",
-            "event": "Average Cash Earnings y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:30pm",
-            "currency": "JPY",
-            "event": "Household Spending y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "Bank Lending y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "Current Account",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "Final GDP Price Index y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 7",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "Final GDP q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "12:01am",
-            "currency": "GBP",
-            "event": "BRC Retail Sales Monitor y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "12:30am",
-            "currency": "AUD",
-            "event": "NAB Business Confidence",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "2:30am",
-            "currency": "CNY",
-            "event": "Trade Balance",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "2:30am",
-            "currency": "CNY",
-            "event": "USD-Denominated Trade Balance",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "3:30am",
-            "currency": "AUD",
-            "event": "Cash Rate",
-            "impact": "High"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "3:30am",
-            "currency": "AUD",
-            "event": "RBA Rate Statement",
-            "impact": "High"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "3:35am",
-            "currency": "JPY",
-            "event": "30-y Bond Auction",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "4:30am",
-            "currency": "AUD",
-            "event": "RBA Press Conference",
-            "impact": "High"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "5:00am",
-            "currency": "JPY",
-            "event": "Economy Watchers Sentiment",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "7:00am",
-            "currency": "EUR",
-            "event": "German Industrial Production m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "7:03am",
-            "currency": "EUR",
-            "event": "Italian Bank Holiday",
-            "impact": "Non-Economic"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "7:45am",
-            "currency": "EUR",
-            "event": "French Trade Balance",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 8",
-            "time": "10:02am",
             "currency": "GBP",
-            "event": "10-y Bond Auction",
+            "event": "Claimant Count Change",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
-            "time": "11:00am",
+            "date": "Tue Dec 15",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "HMRC Payrolls Change",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "7:30am",
+            "currency": "CHF",
+            "event": "PPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "Industrial Production m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "German ZEW Economic Sentiment",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "ZEW Economic Sentiment",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "12:00pm",
             "currency": "USD",
-            "event": "NFIB Small Business Index",
+            "event": "FOMC Member Bowman Speaks",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
-            "time": "1:14pm",
-            "currency": "USD",
-            "event": "ADP Weekly Employment Change",
+            "date": "Tue Dec 15",
+            "time": "1:15pm",
+            "currency": "CAD",
+            "event": "Housing Starts",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "1:15pm",
             "currency": "USD",
             "event": "ADP Weekly Employment Change",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "1:30pm",
             "currency": "CAD",
-            "event": "Trade Balance",
+            "event": "Wholesale Sales m/m",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "1:30pm",
             "currency": "USD",
-            "event": "Revised Nonfarm Productivity q/q",
-            "impact": "Low"
+            "event": "Core PPI m/m",
+            "impact": "High"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "1:30pm",
             "currency": "USD",
-            "event": "Revised Unit Labor Costs q/q",
-            "impact": "Low"
+            "event": "PPI m/m",
+            "impact": "High"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
             "time": "1:30pm",
             "currency": "USD",
-            "event": "Trade Balance",
+            "event": "Empire State Manufacturing Index",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
-            "time": "2:30pm",
+            "date": "Tue Dec 15",
+            "time": "3:00pm",
             "currency": "USD",
-            "event": "Treasury Sec Bessent Speaks",
+            "event": "FOMC Member Bowman Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "3:50pm",
+            "currency": "NZD",
+            "event": "GDT Price Index",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "4:15pm",
+            "currency": "All",
+            "event": "G20 Meetings",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "6:15pm",
+            "currency": "USD",
+            "event": "FOMC Member Williams Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "7:20pm",
+            "currency": "CAD",
+            "event": "BOC Gov Macklem Speaks",
             "impact": "Medium"
         },
         {
-            "date": "Tue Dec 8",
-            "time": "6:01pm",
-            "currency": "USD",
-            "event": "10-y Bond Auction",
+            "date": "Tue Dec 15",
+            "time": "8:00pm",
+            "currency": "NZD",
+            "event": "Westpac Consumer Sentiment",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
+            "time": "9:00pm",
+            "currency": "USD",
+            "event": "TIC Long-Term Purchases",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
             "time": "9:30pm",
             "currency": "USD",
             "event": "API Weekly Statistical Bulletin",
             "impact": "Low"
         },
         {
-            "date": "Tue Dec 8",
+            "date": "Tue Dec 15",
+            "time": "9:45pm",
+            "currency": "NZD",
+            "event": "Current Account",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "10:00pm",
+            "currency": "AUD",
+            "event": "Flash Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "10:00pm",
+            "currency": "AUD",
+            "event": "Flash Services PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
+            "time": "11:30pm",
+            "currency": "AUD",
+            "event": "MI Leading Index m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 15",
             "time": "11:50pm",
             "currency": "JPY",
-            "event": "M2 Money Stock y/y",
+            "event": "Core Machinery Orders m/m",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "1:00am",
-            "currency": "NZD",
-            "event": "Official Cash Rate",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "1:00am",
-            "currency": "NZD",
-            "event": "RBNZ Monetary Policy Statement",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "1:00am",
-            "currency": "NZD",
-            "event": "RBNZ Rate Statement",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "1:30am",
-            "currency": "CNY",
-            "event": "CPI y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "1:30am",
-            "currency": "CNY",
-            "event": "PPI y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "2:00am",
-            "currency": "NZD",
-            "event": "RBNZ Press Conference",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "6:00am",
+            "date": "Tue Dec 15",
+            "time": "11:50pm",
             "currency": "JPY",
-            "event": "Prelim Machine Tool Orders y/y",
+            "event": "Trade Balance",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
+            "date": "Wed Dec 16",
+            "time": "12:30am",
+            "currency": "JPY",
+            "event": "Flash Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "4:30am",
+            "currency": "JPY",
+            "event": "Tertiary Industry Activity m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
             "time": "7:00am",
-            "currency": "EUR",
-            "event": "German Trade Balance",
+            "currency": "GBP",
+            "event": "CPI y/y",
+            "impact": "High"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "Core CPI y/y",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "9:10am",
+            "date": "Wed Dec 16",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "PPI Input m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "PPI Output m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "RPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "8:15am",
             "currency": "EUR",
-            "event": "ECB President Lagarde Speaks",
+            "event": "French Flash Manufacturing PMI",
             "impact": "Medium"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "10:00am",
+            "date": "Wed Dec 16",
+            "time": "8:15am",
+            "currency": "EUR",
+            "event": "French Flash Services PMI",
+            "impact": "Medium"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "8:30am",
+            "currency": "EUR",
+            "event": "German Flash Manufacturing PMI",
+            "impact": "Medium"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "8:30am",
+            "currency": "EUR",
+            "event": "German Flash Services PMI",
+            "impact": "Medium"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "9:00am",
+            "currency": "EUR",
+            "event": "Flash Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "9:00am",
+            "currency": "EUR",
+            "event": "Flash Services PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "9:30am",
             "currency": "GBP",
-            "event": "MPC Member Breeden Speaks",
+            "event": "Flash Manufacturing PMI",
+            "impact": "Medium"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "9:30am",
+            "currency": "GBP",
+            "event": "Flash Services PMI",
+            "impact": "Medium"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "9:30am",
+            "currency": "GBP",
+            "event": "HPI y/y",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "2:45pm",
-            "currency": "CAD",
-            "event": "BOC Rate Statement",
+            "date": "Wed Dec 16",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "Italian Trade Balance",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "Trade Balance",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Core Retail Sales m/m",
             "impact": "High"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "2:45pm",
-            "currency": "CAD",
-            "event": "Overnight Rate",
+            "date": "Wed Dec 16",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Retail Sales m/m",
             "impact": "High"
         },
         {
-            "date": "Wed Dec 9",
+            "date": "Wed Dec 16",
+            "time": "2:00pm",
+            "currency": "CHF",
+            "event": "SNB Quarterly Bulletin",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "2:00pm",
+            "currency": "USD",
+            "event": "FOMC Member Bowman Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "2:15pm",
+            "currency": "USD",
+            "event": "Capacity Utilization Rate",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "2:15pm",
+            "currency": "USD",
+            "event": "Industrial Production m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "2:45pm",
+            "currency": "USD",
+            "event": "Flash Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "2:45pm",
+            "currency": "USD",
+            "event": "Flash Services PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
             "time": "3:00pm",
             "currency": "USD",
-            "event": "Existing Home Sales",
+            "event": "Business Inventories m/m",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
+            "date": "Wed Dec 16",
             "time": "3:00pm",
             "currency": "USD",
-            "event": "Final Wholesale Inventories m/m",
+            "event": "NAHB Housing Market Index",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "3:30pm",
-            "currency": "CAD",
-            "event": "BOC Press Conference",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
+            "date": "Wed Dec 16",
             "time": "3:30pm",
             "currency": "USD",
             "event": "Crude Oil Inventories",
             "impact": "Low"
         },
         {
-            "date": "Wed Dec 9",
-            "time": "6:00pm",
-            "currency": "EUR",
-            "event": "German Buba President Nagel Speaks",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "7:00pm",
-            "currency": "USD",
-            "event": "Federal Funds Rate",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "7:00pm",
-            "currency": "USD",
-            "event": "FOMC Economic Projections",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "7:00pm",
-            "currency": "USD",
-            "event": "FOMC Statement",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "7:30pm",
-            "currency": "USD",
-            "event": "FOMC Press Conference",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 9",
+            "date": "Wed Dec 16",
             "time": "9:45pm",
             "currency": "NZD",
-            "event": "Visitor Arrivals m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "BSI Manufacturing Index",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 9",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "PPI y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "12:01am",
-            "currency": "GBP",
-            "event": "RICS House Price Balance",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "7:00am",
-            "currency": "EUR",
-            "event": "German Final CPI m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "8:30am",
-            "currency": "CHF",
-            "event": "SNB Monetary Policy Assessment",
+            "event": "GDP q/q",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "8:30am",
-            "currency": "CHF",
-            "event": "SNB Policy Rate",
+            "date": "Thu Dec 17",
+            "time": "12:00am",
+            "currency": "AUD",
+            "event": "MI Inflation Expectations",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "12:30am",
+            "currency": "AUD",
+            "event": "Employment Change",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
+            "date": "Thu Dec 17",
+            "time": "12:30am",
+            "currency": "AUD",
+            "event": "Unemployment Rate",
+            "impact": "High"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "8:00am",
+            "currency": "CHF",
+            "event": "SECO Economic Forecasts",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
             "time": "9:00am",
-            "currency": "CHF",
-            "event": "SNB Press Conference",
-            "impact": "High"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "10:15am",
             "currency": "EUR",
-            "event": "Eurogroup Meetings",
+            "event": "German ifo Business Climate",
             "impact": "Low"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Core CPI m/m",
+            "date": "Thu Dec 17",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "Final Core CPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "10:00am",
+            "currency": "EUR",
+            "event": "Final CPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "11:15am",
+            "currency": "EUR",
+            "event": "EU Economic Summit",
+            "impact": "Medium"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "12:00pm",
+            "currency": "GBP",
+            "event": "Monetary Policy Summary",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Core CPI y/y",
+            "date": "Thu Dec 17",
+            "time": "12:00pm",
+            "currency": "GBP",
+            "event": "MPC Official Bank Rate Votes",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "CPI m/m",
+            "date": "Thu Dec 17",
+            "time": "12:00pm",
+            "currency": "GBP",
+            "event": "Official Bank Rate",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "CPI y/y",
+            "date": "Thu Dec 17",
+            "time": "1:15pm",
+            "currency": "EUR",
+            "event": "Main Refinancing Rate",
             "impact": "High"
         },
         {
-            "date": "Thu Dec 10",
+            "date": "Thu Dec 17",
+            "time": "1:15pm",
+            "currency": "EUR",
+            "event": "Monetary Policy Statement",
+            "impact": "High"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Foreign Securities Purchases",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "IPPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "NHPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "RMPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Philly Fed Manufacturing Index",
+            "impact": "Medium"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Building Permits",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Housing Starts",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Import Prices m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
             "time": "1:30pm",
             "currency": "USD",
             "event": "Unemployment Claims",
             "impact": "Low"
         },
         {
-            "date": "Thu Dec 10",
+            "date": "Thu Dec 17",
+            "time": "1:45pm",
+            "currency": "EUR",
+            "event": "ECB Press Conference",
+            "impact": "High"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "3:00pm",
+            "currency": "USD",
+            "event": "Pending Home Sales m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
             "time": "3:30pm",
             "currency": "USD",
             "event": "Natural Gas Storage",
             "impact": "Low"
         },
         {
-            "date": "Thu Dec 10",
-            "time": "6:01pm",
-            "currency": "USD",
-            "event": "30-y Bond Auction",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "6:58pm",
-            "currency": "USD",
-            "event": "Federal Budget Balance",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "9:30pm",
-            "currency": "AUD",
-            "event": "Mid-Year Economic and Fiscal Outlook",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 10",
-            "time": "9:30pm",
-            "currency": "NZD",
-            "event": "BusinessNZ Manufacturing Index",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "7:00am",
+            "date": "Thu Dec 17",
+            "time": "7:00pm",
             "currency": "GBP",
-            "event": "GDP m/m",
+            "event": "MPC Member Mann Speaks",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "9:45pm",
+            "currency": "NZD",
+            "event": "FPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "9:45pm",
+            "currency": "NZD",
+            "event": "Trade Balance",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "11:30pm",
+            "currency": "JPY",
+            "event": "National Core CPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "12:00am",
+            "currency": "NZD",
+            "event": "ANZ Business Confidence",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "12:01am",
+            "currency": "GBP",
+            "event": "GfK Consumer Confidence",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "3:30am",
+            "currency": "JPY",
+            "event": "BOJ Policy Rate",
             "impact": "High"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Construction Output m/m",
-            "impact": "Low"
+            "date": "Fri Dec 18",
+            "time": "3:30am",
+            "currency": "JPY",
+            "event": "Monetary Policy Statement",
+            "impact": "High"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Goods Trade Balance",
-            "impact": "Low"
+            "date": "Fri Dec 18",
+            "time": "6:30am",
+            "currency": "JPY",
+            "event": "BOJ Press Conference",
+            "impact": "High"
         },
         {
-            "date": "Fri Dec 11",
+            "date": "Fri Dec 18",
             "time": "7:00am",
-            "currency": "GBP",
-            "event": "Index of Services 3m/3m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Industrial Production m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Manufacturing Production m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "7:45am",
             "currency": "EUR",
-            "event": "French Final CPI m/m",
+            "event": "German GfK Consumer Climate",
             "impact": "Low"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "9:00am",
+            "date": "Fri Dec 18",
+            "time": "7:00am",
             "currency": "EUR",
-            "event": "Italian Industrial Production m/m",
+            "event": "German PPI m/m",
             "impact": "Low"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "9:30am",
+            "date": "Fri Dec 18",
+            "time": "7:00am",
             "currency": "GBP",
-            "event": "Consumer Inflation Expectations",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "10:00am",
-            "currency": "EUR",
-            "event": "Italian Quarterly Unemployment Rate",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "10:15am",
-            "currency": "EUR",
-            "event": "ECOFIN Meetings",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "1:30pm",
-            "currency": "CAD",
-            "event": "Building Permits m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "2:40pm",
-            "currency": "USD",
-            "event": "FOMC Member Barkin Speaks",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "2:40pm",
-            "currency": "USD",
-            "event": "FOMC Member Goolsbee Speaks",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "3:30pm",
-            "currency": "AUD",
-            "event": "CB Leading Index m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 11",
-            "time": "7:00pm",
-            "currency": "USD",
-            "event": "FOMC Member Waller Speaks",
+            "event": "Retail Sales m/m",
             "impact": "Medium"
         },
         {
-            "date": "Fri Dec 11",
-            "time": "7:15pm",
+            "date": "Fri Dec 18",
+            "time": "9:00am",
+            "currency": "EUR",
+            "event": "Current Account",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "11:00am",
+            "currency": "GBP",
+            "event": "CBI Industrial Order Expectations",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "11:15am",
+            "currency": "EUR",
+            "event": "EU Economic Summit",
+            "impact": "Medium"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Core Retail Sales m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "1:30pm",
+            "currency": "CAD",
+            "event": "Retail Sales m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "1:30pm",
             "currency": "USD",
-            "event": "FOMC Member Cook Speaks",
+            "event": "Current Account",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "2:00pm",
+            "currency": "EUR",
+            "event": "Belgian NBB Business Climate",
+            "impact": "Low"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "3:00pm",
+            "currency": "USD",
+            "event": "Revised UoM Consumer Sentiment",
+            "impact": "Medium"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "3:00pm",
+            "currency": "USD",
+            "event": "Revised UoM Inflation Expectations",
+            "impact": "Medium"
+        },
+        {
+            "date": "Fri Dec 18",
+            "time": "3:00pm",
+            "currency": "USD",
+            "event": "CB Leading Index m/m",
             "impact": "Low"
         }
     ]
