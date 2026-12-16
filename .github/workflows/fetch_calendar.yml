@@ -1,11 +1,10 @@
+
 name: Fetch Forex Factory Calendar
 
 on:
   schedule:
-    # UTC 0:00, 6:00, 12:00, 18:00 に実行（6時間ごと）
     - cron: '0 */6 * * *'
 
-  # Actions画面からの手動実行
   workflow_dispatch:
 
 jobs:
@@ -22,22 +21,44 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.12'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install cloudscraper beautifulsoup4
+          pip install requests
 
       - name: Run script
         run: |
-          python fetch_calendar.py
+          python scrape_forex_factory.py \
+            --output calendar_data.json \
+            --timeout 20 \
+            --retries 3
 
-      - name: Check calendar_data.json
+      - name: Validate calendar_data.json
         run: |
-          echo "=== calendar_data.json ==="
-          ls -lh calendar_data.json
-          head -c 500 calendar_data.json || true
+          python - <<'PY'
+          import json
+          import os
+
+          path = "calendar_data.json"
+
+          if not os.path.exists(path):
+              raise SystemExit("ERROR: File not found")
+
+          with open(path, encoding="utf-8") as f:
+              data = json.load(f)
+
+          if not isinstance(data.get("events"), list):
+              raise SystemExit("ERROR: Invalid events")
+
+          if not data["events"]:
+              raise SystemExit("ERROR: No events")
+
+          print("Updated:", data["updated_at"])
+          print("Events:", len(data["events"]))
+          print("Validation successful")
+          PY
 
       - name: Commit and push if changed
         run: |
@@ -47,7 +68,7 @@ jobs:
           git add calendar_data.json
 
           if git diff --cached --quiet; then
-            echo "calendar_data.json に変更はありません"
+            echo "No changes detected"
           else
             git commit -m "Auto-update calendar_data.json"
             git push
