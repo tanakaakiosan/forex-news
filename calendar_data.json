@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-15 09:45:07 JST",
+    "updated_at": "2026-12-16 10:57:44 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -284,16 +284,16 @@
         },
         {
             "date": "Tue Dec 15",
-            "time": "3:00pm",
-            "currency": "USD",
-            "event": "FOMC Member Bowman Speaks",
+            "time": "2:13pm",
+            "currency": "NZD",
+            "event": "GDT Price Index",
             "impact": "Low"
         },
         {
             "date": "Tue Dec 15",
-            "time": "3:50pm",
-            "currency": "NZD",
-            "event": "GDT Price Index",
+            "time": "3:00pm",
+            "currency": "USD",
+            "event": "FOMC Member Bowman Speaks",
             "impact": "Low"
         },
         {
@@ -361,13 +361,6 @@
         },
         {
             "date": "Tue Dec 15",
-            "time": "11:30pm",
-            "currency": "AUD",
-            "event": "MI Leading Index m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 15",
             "time": "11:50pm",
             "currency": "JPY",
             "event": "Core Machinery Orders m/m",
@@ -378,6 +371,13 @@
             "time": "11:50pm",
             "currency": "JPY",
             "event": "Trade Balance",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 16",
+            "time": "12:02am",
+            "currency": "AUD",
+            "event": "MI Leading Index m/m",
             "impact": "Low"
         },
         {
@@ -666,6 +666,13 @@
             "currency": "GBP",
             "event": "Official Bank Rate",
             "impact": "High"
+        },
+        {
+            "date": "Thu Dec 17",
+            "time": "12:00pm",
+            "currency": "GBP",
+            "event": "BOE Inflation Letter",
+            "impact": "Low"
         },
         {
             "date": "Thu Dec 17",
