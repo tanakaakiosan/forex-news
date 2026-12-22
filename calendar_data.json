@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-22 09:06:56 JST",
+    "updated_at": "2026-12-22 22:35:34 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -95,13 +95,6 @@
         },
         {
             "date": "Tue Dec 22",
-            "time": "7:02am",
-            "currency": "CNY",
-            "event": "Foreign Direct Investment ytd/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
             "time": "1:15pm",
             "currency": "USD",
             "event": "ADP Weekly Employment Change",
@@ -147,6 +140,13 @@
             "time": "11:50pm",
             "currency": "JPY",
             "event": "Monetary Policy Meeting Minutes",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 23",
+            "time": "7:02am",
+            "currency": "CNY",
+            "event": "Foreign Direct Investment ytd/y",
             "impact": "Low"
         },
         {
