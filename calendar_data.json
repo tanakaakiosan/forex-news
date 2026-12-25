@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-12-25 13:52:44 JST",
+    "updated_at": "2026-12-25 22:10:08 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -320,13 +320,6 @@
         {
             "date": "Fri Dec 25",
             "time": "7:02am",
-            "currency": "CNY",
-            "event": "Foreign Direct Investment ytd/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 25",
-            "time": "7:02am",
             "currency": "EUR",
             "event": "German Bank Holiday",
             "impact": "Non-Economic"
@@ -344,6 +337,13 @@
             "currency": "GBP",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Dec 25",
+            "time": "9:00am",
+            "currency": "CNY",
+            "event": "Foreign Direct Investment ytd/y",
+            "impact": "Low"
         },
         {
             "date": "Fri Dec 25",
