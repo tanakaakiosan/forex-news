@@ -1,359 +1,261 @@
 {
-    "updated_at": "2026-12-27 13:38:06 JST",
+    "updated_at": "2026-12-27 21:45:18 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
-            "date": "Mon Dec 21",
-            "time": "12:30am",
-            "currency": "AUD",
-            "event": "Private Sector Credit m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "1:00am",
-            "currency": "CNY",
-            "event": "1-y Loan Prime Rate",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "1:00am",
-            "currency": "CNY",
-            "event": "5-y Loan Prime Rate",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "2:00am",
-            "currency": "NZD",
-            "event": "Credit Card Spending y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "11:00am",
-            "currency": "EUR",
-            "event": "German Buba Monthly Report",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "11:00am",
-            "currency": "GBP",
-            "event": "CBI Realized Sales",
-            "impact": "Low"
-        },
-        {
-            "date": "Mon Dec 21",
-            "time": "3:00pm",
-            "currency": "EUR",
-            "event": "Consumer Confidence",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "12:30am",
-            "currency": "AUD",
-            "event": "Monetary Policy Meeting Minutes",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "5:00am",
-            "currency": "JPY",
-            "event": "BOJ Core CPI y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Current Account",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Final GDP q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Public Sector Net Borrowing",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "7:00am",
-            "currency": "GBP",
-            "event": "Revised Business Investment q/q",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "1:15pm",
-            "currency": "USD",
-            "event": "ADP Weekly Employment Change",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "1:30pm",
-            "currency": "CAD",
-            "event": "NHPI m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "2:00pm",
-            "currency": "CNY",
-            "event": "CB Leading Index m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "3:00pm",
-            "currency": "USD",
-            "event": "CB Consumer Confidence",
-            "impact": "Medium"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "3:00pm",
-            "currency": "USD",
-            "event": "Richmond Manufacturing Index",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "9:30pm",
-            "currency": "USD",
-            "event": "API Weekly Statistical Bulletin",
-            "impact": "Low"
-        },
-        {
-            "date": "Tue Dec 22",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "Monetary Policy Meeting Minutes",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "7:00am",
-            "currency": "EUR",
-            "event": "German Import Prices m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "9:00am",
-            "currency": "CHF",
-            "event": "UBS Economic Expectations",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "CAD",
-            "event": "GDP m/m",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Core PCE Price Index m/m",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Final GDP q/q",
-            "impact": "High"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Final GDP Price Index q/q",
-            "impact": "Medium"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Core Durable Goods Orders m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Durable Goods Orders m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Personal Income m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Personal Spending m/m",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "1:30pm",
-            "currency": "USD",
-            "event": "Unemployment Claims",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "3:00pm",
-            "currency": "USD",
-            "event": "New Home Sales",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "3:30pm",
-            "currency": "USD",
-            "event": "Crude Oil Inventories",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "5:00pm",
-            "currency": "USD",
-            "event": "Natural Gas Storage",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "6:30pm",
-            "currency": "CAD",
-            "event": "BOC Summary of Deliberations",
-            "impact": "Low"
-        },
-        {
-            "date": "Wed Dec 23",
-            "time": "11:50pm",
-            "currency": "JPY",
-            "event": "SPPI y/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Thu Dec 24",
-            "time": "3:44am",
-            "currency": "JPY",
-            "event": "BOJ Gov Ueda Speaks",
-            "impact": "High"
-        },
-        {
-            "date": "Thu Dec 24",
-            "time": "7:02am",
-            "currency": "EUR",
-            "event": "German Bank Holiday",
-            "impact": "Non-Economic"
-        },
-        {
-            "date": "Thu Dec 24",
+            "date": "Sun Dec 27",
             "time": "8:00pm",
             "currency": "NZD",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
         },
         {
-            "date": "Thu Dec 24",
+            "date": "Sun Dec 27",
             "time": "9:00pm",
             "currency": "AUD",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
         },
         {
-            "date": "Thu Dec 24",
-            "time": "11:30pm",
+            "date": "Sun Dec 27",
+            "time": "11:50pm",
             "currency": "JPY",
-            "event": "Tokyo Core CPI y/y",
-            "impact": "Medium"
-        },
-        {
-            "date": "Thu Dec 24",
-            "time": "11:30pm",
-            "currency": "JPY",
-            "event": "Unemployment Rate",
+            "event": "BOJ Summary of Opinions",
             "impact": "Low"
         },
         {
-            "date": "Fri Dec 25",
-            "time": "5:00am",
+            "date": "Sun Dec 27",
+            "time": "11:50pm",
             "currency": "JPY",
-            "event": "Housing Starts y/y",
+            "event": "Prelim Industrial Production m/m",
             "impact": "Low"
         },
         {
-            "date": "Fri Dec 25",
-            "time": "7:00am",
-            "currency": "CHF",
-            "event": "Bank Holiday",
-            "impact": "Non-Economic"
+            "date": "Sun Dec 27",
+            "time": "11:50pm",
+            "currency": "JPY",
+            "event": "Retail Sales y/y",
+            "impact": "Low"
         },
         {
-            "date": "Fri Dec 25",
-            "time": "7:01am",
-            "currency": "EUR",
-            "event": "French Bank Holiday",
-            "impact": "Non-Economic"
-        },
-        {
-            "date": "Fri Dec 25",
-            "time": "7:02am",
-            "currency": "EUR",
-            "event": "German Bank Holiday",
-            "impact": "Non-Economic"
-        },
-        {
-            "date": "Fri Dec 25",
-            "time": "7:03am",
-            "currency": "EUR",
-            "event": "Italian Bank Holiday",
-            "impact": "Non-Economic"
-        },
-        {
-            "date": "Fri Dec 25",
+            "date": "Mon Dec 28",
             "time": "8:00am",
             "currency": "GBP",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
         },
         {
-            "date": "Fri Dec 25",
-            "time": "9:00am",
-            "currency": "CNY",
-            "event": "Foreign Direct Investment ytd/y",
-            "impact": "Low"
-        },
-        {
-            "date": "Fri Dec 25",
+            "date": "Mon Dec 28",
             "time": "1:00pm",
             "currency": "CAD",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
         },
         {
-            "date": "Fri Dec 25",
+            "date": "Mon Dec 28",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Goods Trade Balance",
+            "impact": "Low"
+        },
+        {
+            "date": "Mon Dec 28",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Prelim Wholesale Inventories m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 29",
+            "time": "2:00pm",
+            "currency": "USD",
+            "event": "HPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 29",
+            "time": "2:00pm",
+            "currency": "USD",
+            "event": "S&P/CS Composite-20 HPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Tue Dec 29",
+            "time": "9:30pm",
+            "currency": "USD",
+            "event": "API Weekly Statistical Bulletin",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "7:00am",
+            "currency": "GBP",
+            "event": "Nationwide HPI m/m",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "8:00am",
+            "currency": "CHF",
+            "event": "KOF Economic Barometer",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "8:00am",
+            "currency": "EUR",
+            "event": "Spanish Flash CPI y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "9:00am",
+            "currency": "EUR",
+            "event": "M3 Money Supply y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "9:00am",
+            "currency": "EUR",
+            "event": "Private Loans y/y",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "2:45pm",
+            "currency": "USD",
+            "event": "Chicago PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "3:30pm",
+            "currency": "USD",
+            "event": "Crude Oil Inventories",
+            "impact": "Low"
+        },
+        {
+            "date": "Wed Dec 30",
+            "time": "7:00pm",
+            "currency": "USD",
+            "event": "FOMC Meeting Minutes",
+            "impact": "High"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "12:00am",
+            "currency": "JPY",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "1:30am",
+            "currency": "CNY",
+            "event": "Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "1:30am",
+            "currency": "CNY",
+            "event": "Non-Manufacturing PMI",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "7:02am",
+            "currency": "EUR",
+            "event": "German Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "1:30pm",
+            "currency": "USD",
+            "event": "Unemployment Claims",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "3:30pm",
+            "currency": "USD",
+            "event": "Natural Gas Storage",
+            "impact": "Low"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "8:00pm",
+            "currency": "NZD",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Thu Dec 31",
+            "time": "9:00pm",
+            "currency": "AUD",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "12:00am",
+            "currency": "JPY",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "12:01am",
+            "currency": "CNY",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "7:00am",
+            "currency": "CHF",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "7:01am",
+            "currency": "EUR",
+            "event": "French Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "7:02am",
+            "currency": "EUR",
+            "event": "German Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "7:03am",
+            "currency": "EUR",
+            "event": "Italian Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "8:00am",
+            "currency": "GBP",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
+            "time": "1:00pm",
+            "currency": "CAD",
+            "event": "Bank Holiday",
+            "impact": "Non-Economic"
+        },
+        {
+            "date": "Fri Jan 1",
             "time": "1:00pm",
             "currency": "USD",
             "event": "Bank Holiday",
