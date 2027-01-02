@@ -1,5 +1,5 @@
 {
-    "updated_at": "2027-01-02 08:18:04 JST",
+    "updated_at": "2027-01-02 14:03:10 JST",
     "source_timezone_note": "date/time fields are exactly as published in the Forex Factory weekly XML feed (US Eastern Time, America/New_York)",
     "events": [
         {
@@ -267,6 +267,13 @@
             "currency": "USD",
             "event": "Bank Holiday",
             "impact": "Non-Economic"
+        },
+        {
+            "date": "Sat Jan 2",
+            "time": "2:00pm",
+            "currency": "USD",
+            "event": "President Trump Speaks",
+            "impact": "Medium"
         }
     ]
 }
